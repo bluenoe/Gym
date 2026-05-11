@@ -1,10 +1,10 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import tailwindcss from '@tailwindcss/vite' // Thêm dòng này
+import tailwindcss from '@tailwindcss/vite' // Import ở đây
 
 export default defineConfig({
   plugins: [
     react(),
-    tailwindcss(), // Thêm dòng này vào mảng plugins
+    tailwindcss(), // Cắm nó vào đây
   ],
 })
